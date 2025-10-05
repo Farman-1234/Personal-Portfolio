@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohd Farman - Data Analyst Portfolio</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">MF</div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+<ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('skills')">Skills</a></li>
+    <li><a href="#" onclick="showPage('projects')">Projects</a></li>
+    <li><a href="#" onclick="showPage('certifications')">Certifications</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+</ul>
+
+        </div>
+     
+
+
+    </nav>
+
+    <!-- Home Page -->
+    <div class="page active" id="home">
+        <div class="container">
+            <div class="home-content">
+                <div class="hero-text">
+                    <h1>Hi, I'm Mohd Farman</h1>
+                    <div class="tagline">Aspiring Data Analyst | Power BI | SQL | Excel | Python</div>
+                    <p>Hey there! 👋 I'm <strong>Mohd Farman</strong>, a passionate <strong>Data Analyst</strong> who loves turning complex data into clear, actionable insights. With skills in <strong>Power BI, SQL, and Excel</strong>, I bring stories to life through data visualization and analysis. I'm driven by curiosity, continuous learning, and the goal of making smarter business decisions through data.</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn btn-primary" onclick="showPage('projects')">View My Work</a>
+                        <a href="#" class="btn btn-secondary" onclick="showPage('contact')">Get In Touch</a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="https://github.com/Farman-1234" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:farmanshaikh764@gmail.com" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+917668558975" title="Phone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-circle">
+                        <!-- Replace this image source with your actual photo -->
+                        <img src="https://lh3.googleusercontent.com/a/ACg8ocLKcds16lrJ2dGh9AKmtozZiSlkH4gmzBU3vHaaauU3hBrk9Qao=s288-c-no" alt="Mohd Farman" id="profileImg">
+                        <!-- If image not available, icon will show -->
+                        <i class="fas fa-user profile-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div class="page" id="about">
+        <div class="container">
+            <div class="content-section">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://lh3.googleusercontent.com/a/ACg8ocLKcds16lrJ2dGh9AKmtozZiSlkH4gmzBU3vHaaauU3hBrk9Qao=s288-c-no" alt="Mohd Farman" class="about-photo">
+                    </div>
+                    <div class="about-text">
+                     <div style="background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+            padding: 20px 30px;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 18px;
+            color: #1e293b;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: 30px auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: justify;">
+I'm <strong>Mohd Farman</strong>, a passionate <strong>Data Analytics enthusiast</strong> currently pursuing my <strong>Bachelor of Engineering in Computer Science</strong> from <strong>Chandigarh University (Class of 2025)</strong>. My journey into data analytics began with a deep curiosity for how numbers can tell powerful stories and shape real-world business decisions. I specialize in using <strong>Power BI, SQL, Excel, and Python</strong> to collect, clean, analyze, and visualize data that brings insights to life. I'm a continuous learner driven by innovation and a desire to turn data into strategies that help businesses grow smarter.
+</div>
+
+
+
+                    </div>
+                </div>
+                
+                <div class="education-box">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <p class="edu-university"><strong>Chandigarh University</strong></p>
+                    <div class="edu-details">
+    <p>Bachelor of Engineering (B.E.) in <strong>Computer Science</strong> — <em>Chandigarh University</em>, Class of 2025</p>
+</div>
+
+                </div>
+
+                <div class="hobbies-box">
+                    <h3><i class="fas fa-heart"></i> Hobbies & Interests</h3>
+                    <div class="hobbies-grid">
+                        <div class="hobby-item">
+                            <i class="fas fa-plane"></i> Traveling
+                        </div>
+                        <div class="hobby-item">
+                            <i class="fas fa-book"></i> Reading Books
+                        </div>
+                        <div class="hobby-item">
+                            <i class="fas fa-chart-bar"></i> Exploring Data Trends
+                        </div>
+                        <div class="hobby-item">
+                            <i class="fas fa-music"></i> Listening to Music
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Page -->
+    <div class="page" id="skills">
+        <div class="container">
+            <div class="content-section">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code"></i> Languages & Querying</h3>
+                        <ul>
+                            <li>SQL</li>
+                            <li>Python (Pandas, NumPy, Matplotlib)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-chart-pie"></i> Data Visualization</h3>
+                        <ul>
+                            <li>Power BI (DAX, Data Modeling)</li>
+                            <li>Microsoft Excel (Pivot Tables, Power Query)</li>
+                            <li>Tableau</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-broom"></i> Data Processing</h3>
+                        <ul>
+                            <li>Data Cleaning & Transformation</li>
+                            <li>ETL Concepts</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-database"></i> Databases</h3>
+                        <ul>
+                            <li>MySQL</li>
+                            <li>PostgreSQL</li>
+                            <li>MS SQL Server</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-tools"></i> Other Tools</h3>
+                        <ul>
+                            <li>Git/GitHub</li>
+                            <li>Jupyter Notebook</li>
+                            <li>Microsoft PowerPoint</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Page -->
+    <div class="page" id="projects">
+        <div class="container">
+            <div class="content-section">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Blinkit Data Analysis Dashboard</h3>
+                        <p>Comprehensive analysis of Indian retail and quick commerce data with interactive Power BI dashboards showcasing key performance indicators and business insights.</p>
+                        <div class="project-tags">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Excel</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Healthcare Data Analysis</h3>
+                        <p>Built interactive Power BI dashboards for hospital analytics featuring advanced DAX calculations and comprehensive data modeling for healthcare insights.</p>
+                        <div class="project-tags">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">DAX</span>
+                            <span class="tag">Healthcare</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Emergency Department Visits Analysis</h3>
+                        <p>Analyzed hospital emergency department data using SQL queries and Power BI visualizations to identify trends in patient visits and mental health metrics.</p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Excel</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Sales Analysis - SQL & Power BI</h3>
+                        <p>End-to-end sales analytics solution combining SQL queries, data warehousing concepts, and Power BI dashboards for business intelligence insights.</p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Data Warehouse</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Multi-Tool Dashboard Project</h3>
+                        <p>Comprehensive dashboard demonstrating proficiency across Excel, SQL, and Power BI with data cleaning, transformation, and visualization workflows.</p>
+                        <div class="project-tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Power BI</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>OCD Patient Data Analysis</h3>
+                        <p>Domain-specific healthcare project analyzing mental health patient data using SQL and Power BI to provide meaningful insights for clinical decision-making.</p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Mental Health</span>
+                        </div>
+                        <a href="https://github.com/Farman-1234" target="_blank" class="project-link">
+                            View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certifications Page -->
+    <div class="page" id="certifications">
+        <div class="container">
+            <div class="content-section">
+                <h2 class="section-title">Certifications</h2>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to Internet of Things</h3>
+                            <p><strong>NPTEL Online Certification, NPTEL Swayam</strong> | July 2023</p>
+                            <p>Consolidated Score: 77% (Elite Silver)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Data Analytics with Power BI</h3>
+                            <p><strong>Coursera</strong></p>
+                            <p>Comprehensive training in Power BI for data visualization and business intelligence</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>SQL for Data Science</h3>
+                            <p><strong>Coursera</strong></p>
+                            <p>Advanced SQL techniques for data analysis and manipulation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <div class="page" id="contact">
+        <div class="container">
+            <div class="content-section">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-intro">
+                    I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Let's connect!
+                </p>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:farmanshaikh764@gmail.com">farmanshaikh764@gmail.com</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/Farman-1234" target="_blank">github.com/Farman-1234</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+917668558975">+91 7668558975</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Bijnor, Uttar Pradesh, India</p>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <a href="https://drive.google.com/file/d/18APjWzkqHylpqzmQtdoSIZ_qRmk7wq2A/view?usp=sharing" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <p class="resume-note">
+                        Note: Place your resume PDF file as 'resume.pdf' in the same folder
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mohd Farman. All Rights Reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/Farman-1234" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:farmanshaikh764@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
